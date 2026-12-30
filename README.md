@@ -6,10 +6,11 @@ I build apps for things I need or enjoy, from tools that make daily work easier 
 
 | Project | What it does | Built with |
 | :-- | :-- | :-- |
+| **[Android Home](https://abdoshepl-apps.github.io/)** | Runs Android apps on Windows 11 in one place, with search, favourites and drag-and-drop APK install. [Download](https://abdoshepl-apps.github.io/) | Windows app |
 | **ExpiTrack** | Tracks product expiry dates and sends alerts before anything goes out of date. Works in Arabic and English. | Kotlin, Jetpack Compose, Room, Google Apps Script |
 | **BranchOS** | Reads photos of Foodics receipts, checks the numbers against the printed totals, and writes the branch closing report. | JavaScript, OCR |
 
-Source code is private for now. Public releases will be listed here.
+Android Home is free to download. Source code is private for now.
 
 ## How I work
 
